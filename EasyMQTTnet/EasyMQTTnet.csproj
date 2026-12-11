@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
-		<TargetFramework>net8.0</TargetFramework>
+		<TargetFramework>net10.0</TargetFramework>
 		<Authors>Guido Altmann</Authors>
 		<Copyright>(c) 2025 Guido Altmann</Copyright>
 		<Description>A .NET API for Message Queuing with MQTT
@@ -13,11 +13,11 @@ Make working with Message Queuing on .NET as easy as possible.</Description>
 	</PropertyGroup>
 	<ItemGroup>
 		<None Include="../README.md" Pack="true" PackagePath="/" />
-		<PackageReference Include="GitVersion.MsBuild" Version="6.4.0">
+		<PackageReference Include="GitVersion.MsBuild" Version="6.8.2">
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
-		<PackageReference Include="MQTTnet" Version="5.0.1.1416" />
-		<PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+		<PackageReference Include="MQTTnet" Version="5.2.0.1603" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
 	</ItemGroup>
 </Project>

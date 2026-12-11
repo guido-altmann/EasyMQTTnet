@@ -18,7 +18,8 @@ namespace EasyMQTTnet.Tests
             public string Text { get; set; }
         }
 
-        private const string CONNECTIONSTRING = "server=test.mosquitto.org, port=1883";
+        private const string CONNECTIONSTRING = "server=broker.hivemq.com, port=1883";
+        //private const string CONNECTIONSTRING = "server=test.mosquitto.org, port=1883";
         //private const string CONNECTIONSTRING = "server=localhost, port=1883";
 
         [TestMethod()]
