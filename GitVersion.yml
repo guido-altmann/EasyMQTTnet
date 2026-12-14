@@ -1,5 +1,6 @@
-tag-prefix: '[vV]'
-branches: {}
-ignore:
-  sha: []
-merge-message-formats: {}
+calculation:
+  ignore:
+    sha: []
+  merge-message-formats: {}
+  tag-prefix: "[vV]"
+output: {}
