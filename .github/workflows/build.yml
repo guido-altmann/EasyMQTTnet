@@ -5,6 +5,7 @@ on:
     branches: [ master ]
     paths: 
       - 'EasyMQTTnet/**'
+      - 'EasyMQTTnetTests/**'
   pull_request:
     branches: [ master ]
  # watch:
@@ -15,9 +16,11 @@ jobs:
     runs-on: ubuntu-latest
 #    if: github.actor == github.event.repository.owner.login
     steps:
-      - uses: actions/checkout@v1
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
       - name: Setup .NET Core
-        uses: actions/setup-dotnet@v1
+        uses: actions/setup-dotnet@v6
         with:
           dotnet-version: '10.0.x'
       - name: Install dependencies

@@ -16,7 +16,7 @@ dotnet test --filter "FullyQualifiedName~PublishTest"    # single test
 dotnet pack ./EasyMQTTnet/EasyMQTTnet.csproj --configuration Release
 ```
 
-Tests (MSTest, `EasyMQTTnetTests/`) are integration tests that connect to the **public broker `test.mosquitto.org:1883`**, so they need network access and can fail for reasons outside the code. Alternative brokers (broker.hivemq.com, localhost) are commented out in `MessageBusTests.cs`.
+Tests (MSTest, `EasyMQTTnetTests/`) are integration tests against an **in-process MQTT broker** (`MQTTnet.Server`), started once per run in `TestBroker.cs` (`[AssemblyInitialize]`) on a free loopback port. No network, public broker or Docker needed. Use `TestBroker.ConnectionString` in tests.
 
 ## Architecture
 
