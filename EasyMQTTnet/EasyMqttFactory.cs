@@ -22,13 +22,13 @@ namespace EasyMQTTnet
 
             foreach (Match m in Regex.Matches(connectionString, pattern, options))
             {
-                switch (m.Groups["key"].Value)
+                switch (m.Groups["key"].Value.Trim())
                 {
                     case "server":
-                        server = m.Groups["val"].Value;
+                        server = m.Groups["val"].Value.Trim();
                         break;
                     case "port":
-                        _ = int.TryParse(m.Groups["val"].Value, out port);
+                        _ = int.TryParse(m.Groups["val"].Value.Trim(), out port);
                         break;
                 }
             }
